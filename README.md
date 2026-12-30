@@ -130,7 +130,7 @@ Natural-Scene-Image-Classification/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/2300033708/Natural-Scene-Image-Classification-using-CNN
 ```
 
 ### Step 2: Navigate to the Project Folder
